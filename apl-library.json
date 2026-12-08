@@ -1,0 +1,20 @@
+{
+  "name": "crawl4weibo",
+  "package": "crawl4weibo",
+  "version": "1.0.0",
+  "title": "مكتبة crawl4weibo للغة APL",
+  "description": "مكتبة crawl4weibo للغة APL. كلمات عربية للغة APL تلف حزمة crawl4weibo.",
+  "entry": "crawl4weibo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "crawl4weibo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "crawl4weibo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-crawl4weibo"
+}
